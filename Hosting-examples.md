@@ -1,9 +1,11 @@
-# DigitalOcean App Platform
+Information on using the Mojo Drupal template for hosting on different providers.
 
-# Kubernetes
+## DigitalOcean App Platform
 
-# Platform.sh
+## Kubernetes
 
-# Pantheon
+## Platform.sh
 
-# Lagoon
+## Pantheon
+
+## Lagoon
